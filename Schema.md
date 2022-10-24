@@ -33,7 +33,6 @@
 | body       | string    |                          |
 | isComplete | string    | required, default: false |
 | difficulty | int       | required                 |
-| user       | Schema    | required, ref: User      |
 | created_at | datetime  | required                 |
 | updated_at | datetime  | required                 |
 
