@@ -13,14 +13,15 @@
 | tasks          | array     | required, default: [ ]    |
 | items          | array     | required, default: [ ]    |
 | quest          | array     |                           |
+| equipment      | array     | required, default: [ ]    |
 | created_at     | datetime  | required                  |
 | updated_at     | datetime  | required                  |
 
 * health: {temp: int, max: int}
 * tasks: [task_Obj1, task_Obj2, task_Obj3]
-* items: [item_Obj1, item_Obj2, item_Obj3]
+* items: [item_Obj1, item_Obj2, item_Obj3, ...]
 * quest: quest_Obj
-
+* equipment: [item_Obj1(helmet), item_Obj2(weapon), item_Obj3(armor), item_Obj4(pants)]
 
 ***
 
