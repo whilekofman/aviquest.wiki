@@ -17,7 +17,7 @@
 | created_at     | datetime  | required                  |
 | updated_at     | datetime  | required                  |
 
-* health: {temphp: int, maxhp: int}
+* health: {currenthp: int, maxhp: int}
 * tasks: [task_Obj1, task_Obj2, task_Obj3]
 * items: [item_Obj1, item_Obj2, item_Obj3, ...]
 * quest: quest_Obj
