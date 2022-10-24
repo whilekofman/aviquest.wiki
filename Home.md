@@ -10,9 +10,8 @@ Check it out [placeholder link](https://github.com/whilekofman/aviquest)
 
 * [[MVP List]]
 * [[Schema]]
-* [[Sample State]]
-* [[Front-end Routes and Components]]
-* [[Back-end Routes]]
+* [[Technologies and Technical Challenges]]
+
 
 
 
