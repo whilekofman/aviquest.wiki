@@ -12,9 +12,14 @@
 | points         | int       | required, default: 0      |
 | tasks          | array     | required, default: [ ]    |
 | items          | array     | required, default: [ ]    |
-| quest          | array     | required, default: [ ]    |
+| quest          | array     |                           |
 | created_at     | datetime  | required                  |
 | updated_at     | datetime  | required                  |
+
+* tasks: [task_Obj1, task_Obj2, task_Obj3]
+* items: [item_Obj1, item_Obj2, item_Obj3]
+* quest: quest_Obj
+
 
 ***
 
@@ -25,7 +30,7 @@
 | title      | string    | required, primary key    |
 | body       | string    |                          |
 | isComplete | string    | required, default: false |
-| difficulty | int       | required, default: easy  |
+| difficulty | int       | required                 |
 | user       | Schema    | required, ref: User      |
 | created_at | datetime  | required                 |
 | updated_at | datetime  | required                 |
@@ -43,6 +48,8 @@
 | timeFrame   | integer   | required |
 | created_at  | datetime  | required |
 | updated_at  | datetime  | required |
+
+* reward: {coin: int, item: item_Obj}
 
 ***
 
