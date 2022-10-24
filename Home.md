@@ -20,6 +20,47 @@ This allows users to view life errands as a game rather than a chore, which will
 * [[Schema]]
 * [[Technologies and Technical Challenges]]
 
+***
+
+## Group Members and Work Breakdown
+
+| Han Chen | Todo                            |
+|----------|---------------------------------|
+| Day 1    | Splash Page w/ Login and Signup |
+| Day 2    | Navbar CSS                      |
+| Day 3    | Quest Component CSS             |
+| Day 4    | Item Market Place               |
+| Day 5    | Flex                            |
+
+***
+
+| Wilson Chen | Todo                                 |
+|-------------|--------------------------------------|
+| Day 1       | Wiki Page, Task Component            |
+| Day 2       | Canvas Animations, Item Stat Seeding |
+| Day 3       | Quest Progress on Canvas             |
+| Day 4       | Items Component                      |
+| Day 5       | Flex                                 |
+
+***
+
+| Eugene Kofman | Todo                             |
+|---------------|----------------------------------|
+| Day 1         | User Auth, Backend Setup         |
+| Day 2         | AWS S3 item image implementation |
+| Day 3         | Task backend                     |
+| Day 4         | Quest Backend                    |
+| Day 5         | Item Backend                     |
+
+***
+
+| Daniel Li | Todo                                 |
+|-----------|--------------------------------------|
+| Day 1     | User Canvas Banner                   |
+| Day 2     | User Profile Show page               |
+| Day 3     | Canvas Logic for User and Monster HP |
+| Day 4     | Item Showpage                        |
+| Day 5     | Flex                                 |
 
 
 
