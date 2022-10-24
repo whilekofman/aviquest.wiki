@@ -7,7 +7,7 @@
 | username       | string    | required, min: 6, max: 30 |
 | email          | string    | required                  |
 | hashedPassword | string    | required  min: 6, max: 30 |
-| health         | int       | required, default: 10     |
+| health         | Object    | required                  |
 | attack         | int       | required, default: 5      |
 | points         | int       | required, default: 0      |
 | tasks          | array     | required, default: [ ]    |
@@ -16,6 +16,7 @@
 | created_at     | datetime  | required                  |
 | updated_at     | datetime  | required                  |
 
+* health: {temp: int, max: int}
 * tasks: [task_Obj1, task_Obj2, task_Obj3]
 * items: [item_Obj1, item_Obj2, item_Obj3]
 * quest: quest_Obj
