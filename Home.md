@@ -6,6 +6,13 @@ Check it out [placeholder link](https://github.com/whilekofman/aviquest)
 
 ***
 
+**Aviquest Design Documents**
+
+* [[MVP List]]
+* [[Schema]]
+* [[Sample State]]
+* [[Front-end Routes and Components]]
+* [[Back-end Routes]]
 
 
 
