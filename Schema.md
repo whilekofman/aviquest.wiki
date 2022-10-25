@@ -12,7 +12,8 @@
 | points         | int       | required, default: 0      |
 | tasks          | array     | required, default: [ ]    |
 | items          | array     | required, default: [ ]    |
-| quest          | array     |                           |
+| equipment      | array     | required, default: [ ]    |
+| quest          | Object    |                           |
 | equipment      | array     | required, default: [ ]    |
 | imageUrl       | string    |                           |
 | created_at     | datetime  | required                  |
