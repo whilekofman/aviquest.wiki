@@ -33,7 +33,7 @@
 | title      | string    | required, primary key    |
 | body       | string    |                          |
 | isComplete | string    | required, default: false |
-| difficulty | int       | required                 |
+| difficulty | int       | required, default: 1     |
 | created_at | datetime  | required                 |
 | updated_at | datetime  | required                 |
 
