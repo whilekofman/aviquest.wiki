@@ -44,11 +44,12 @@
 
 | Quest       | Data Type | Details  |
 |-------------|-----------|----------|
-| title       | string    | requried |
+| title       | string    | required |
 | description | string    | required |
 | reward      | Object    | required |
 | monster     | Object    | required |
 | timeFrame   | integer   | required |
+| text        | string    | required |
 | created_at  | datetime  | required |
 | updated_at  | datetime  | required |
 
