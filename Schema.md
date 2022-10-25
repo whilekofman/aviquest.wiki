@@ -14,6 +14,7 @@
 | items          | array     | required, default: [ ]    |
 | quest          | array     |                           |
 | equipment      | array     | required, default: [ ]    |
+| imageUrl       | string    |                           |
 | created_at     | datetime  | required                  |
 | updated_at     | datetime  | required                  |
 
