@@ -46,6 +46,7 @@
 | title       | string    | requried |
 | description | string    | required |
 | reward      | Object    | required |
+| monster     | Object    | required |
 | timeFrame   | integer   | required |
 | created_at  | datetime  | required |
 | updated_at  | datetime  | required |
