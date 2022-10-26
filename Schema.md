@@ -64,6 +64,7 @@
 | name        | string    | requried             |
 | description | string    | required             |
 | attack      | integer   | required             |
+| health      | integer   | required             |
 | imageUrl    | string    | required             |
 | rarity      | integer   | required, default: 1 |
 | created_at  | datetime  | required             |
