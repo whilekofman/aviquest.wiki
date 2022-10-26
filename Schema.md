@@ -67,5 +67,6 @@
 | health      | integer   | required             |
 | imageUrl    | string    | required             |
 | rarity      | integer   | required, default: 1 |
+| price       | integer   | required             |
 | created_at  | datetime  | required             |
 | updated_at  | datetime  | required             |
