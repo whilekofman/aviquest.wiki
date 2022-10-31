@@ -2,7 +2,7 @@
 
 Aviquest is a gamified todo list and task manager! 
 
-Check it out [placeholder link](https://github.com/whilekofman/aviquest)
+Check it out [Live-Link](https://aviquest.herokuapp.com/)
 
 ***
 
